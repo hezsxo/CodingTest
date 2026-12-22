@@ -1,0 +1,19 @@
+import java.util.Arrays;
+import java.util.ArrayList;
+import java.util.Comparator;
+
+class Solution {
+    public ArrayList<Integer> solution(int[] arr, int divisor) {
+        ArrayList<Integer> answer = new ArrayList<>();
+        for(int i = 0; i < arr.length; i++){
+            if(arr[i] % divisor == 0){
+                answer.add(arr[i]);
+            }
+        }
+        answer.sort(Comparator.naturalOrder());
+        if(answer.isEmpty()){
+            answer.add(-1);
+        }
+        return answer;
+    }
+}
